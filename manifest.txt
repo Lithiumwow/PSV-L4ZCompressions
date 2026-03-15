@@ -1,0 +1,3 @@
+# LZ4 Decompression Manifest v1
+# Fields: src_rel|dst_rel|original_size|compressed_size
+PPSA04264.exfat.lz4|PPSA04264.exfat|95200000000|94000000000
